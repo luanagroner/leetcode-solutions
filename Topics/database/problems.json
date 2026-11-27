@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:25:25.585Z",
+  "updatedAt": "2026-11-27T20:25:29.690Z",
   "problems": [
     {
       "frontendId": "176",
@@ -464,6 +464,26 @@
           "path": "1587-bank-account-summary-ii/1587-bank-account-summary-ii.py",
           "sha": "6e3f48f56835c906a6fca7fae88a1484708573ff",
           "lastSyncedAt": "2026-11-27T20:23:44.045Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1667",
+      "title": "Fix Names in a Table",
+      "slug": "fix-names-in-a-table",
+      "problemName": "1667-fix-names-in-a-table",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fix-names-in-a-table/",
+      "folderPath": "1667-fix-names-in-a-table/",
+      "readmePath": "1667-fix-names-in-a-table/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "1667-fix-names-in-a-table.py",
+          "path": "1667-fix-names-in-a-table/1667-fix-names-in-a-table.py",
+          "sha": "68e46e0734c9d5da2382e6ec5038d3788c019c11",
+          "lastSyncedAt": "2026-11-27T20:25:29.690Z"
         }
       ]
     },
