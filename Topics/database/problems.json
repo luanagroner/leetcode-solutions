@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:24:19.948Z",
+  "updatedAt": "2026-11-27T20:24:24.249Z",
   "problems": [
     {
       "frontendId": "550",
@@ -104,6 +104,26 @@
           "path": "0607-sales-person/0607-sales-person.py",
           "sha": "590a8324426f0d79d8a4312e6327374dc3e11198",
           "lastSyncedAt": "2026-11-27T20:24:02.510Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1251",
+      "title": "Average Selling Price",
+      "slug": "average-selling-price",
+      "problemName": "1251-average-selling-price",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/average-selling-price/",
+      "folderPath": "1251-average-selling-price/",
+      "readmePath": "1251-average-selling-price/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1251-average-selling-price.sql",
+          "path": "1251-average-selling-price/1251-average-selling-price.sql",
+          "sha": "da3f13e67d239ae8fc00cddfc6fda82239531692",
+          "lastSyncedAt": "2026-11-27T20:24:24.249Z"
         }
       ]
     },
