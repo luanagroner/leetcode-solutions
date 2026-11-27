@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:37:27.248Z",
+  "updatedAt": "2026-11-27T20:37:29.626Z",
   "problems": [
     {
       "frontendId": "175",
@@ -614,8 +614,8 @@
       "problemName": "1075-project-employees-i",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/project-employees-i/",
-      "folderPath": "1075-project-employees-i/",
-      "readmePath": "1075-project-employees-i/README.md",
+      "folderPath": "Easy/1075-project-employees-i/",
+      "readmePath": "Easy/1075-project-employees-i/README.md",
       "solutions": [
         {
           "language": "MySQL",
@@ -623,7 +623,7 @@
           "filename": "1075-project-employees-i.sql",
           "path": "1075-project-employees-i/1075-project-employees-i.sql",
           "sha": "8bab08d5e6375df6bbcda2edf9dc1bba370c777b",
-          "lastSyncedAt": "2026-11-27T20:31:39.375Z"
+          "lastSyncedAt": "2026-11-27T20:37:29.626Z"
         }
       ]
     },
