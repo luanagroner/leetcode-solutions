@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T21:19:45.941Z",
+  "updatedAt": "2026-11-27T21:19:48.039Z",
   "problems": [
     {
       "frontendId": "175",
@@ -543,7 +543,7 @@
           "filename": "0627-swap-sex-of-employees.sql",
           "path": "0627-swap-sex-of-employees/0627-swap-sex-of-employees.sql",
           "sha": "e3d1bccedd68c681dc75e6c58b910768b0387b72",
-          "lastSyncedAt": "2026-11-27T20:46:56.421Z"
+          "lastSyncedAt": "2026-11-27T21:19:48.039Z"
         }
       ]
     },
