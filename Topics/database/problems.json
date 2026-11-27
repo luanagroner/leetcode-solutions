@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:37:43.635Z",
+  "updatedAt": "2026-11-27T20:37:46.094Z",
   "problems": [
     {
       "frontendId": "175",
@@ -814,8 +814,8 @@
       "problemName": "1527-patients-with-a-condition",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/patients-with-a-condition/",
-      "folderPath": "1527-patients-with-a-condition/",
-      "readmePath": "1527-patients-with-a-condition/README.md",
+      "folderPath": "Easy/1527-patients-with-a-condition/",
+      "readmePath": "Easy/1527-patients-with-a-condition/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -823,7 +823,7 @@
           "filename": "1527-patients-with-a-condition.py",
           "path": "1527-patients-with-a-condition/1527-patients-with-a-condition.py",
           "sha": "8bfdffa801d04dd8fa4cdd2415cce56874a3ae05",
-          "lastSyncedAt": "2026-11-27T20:31:55.396Z"
+          "lastSyncedAt": "2026-11-27T20:37:46.094Z"
         }
       ]
     },
