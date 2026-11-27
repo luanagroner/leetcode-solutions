@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:25:08.176Z",
+  "updatedAt": "2026-11-27T20:25:12.772Z",
   "problems": [
+    {
+      "frontendId": "176",
+      "title": "Second Highest Salary",
+      "slug": "second-highest-salary",
+      "problemName": "0176-second-highest-salary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/second-highest-salary/",
+      "folderPath": "0176-second-highest-salary/",
+      "readmePath": "0176-second-highest-salary/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "0176-second-highest-salary.py",
+          "path": "0176-second-highest-salary/0176-second-highest-salary.py",
+          "sha": "19b9a7f80144d158c1a39c6db3b001ed9e16ac03",
+          "lastSyncedAt": "2026-11-27T20:25:12.772Z"
+        }
+      ]
+    },
     {
       "frontendId": "178",
       "title": "Rank Scores",
