@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:37:38.763Z",
+  "updatedAt": "2026-11-27T20:37:41.372Z",
   "problems": [
     {
       "frontendId": "175",
@@ -34,8 +34,8 @@
       "problemName": "0176-second-highest-salary",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/second-highest-salary/",
-      "folderPath": "0176-second-highest-salary/",
-      "readmePath": "0176-second-highest-salary/README.md",
+      "folderPath": "Medium/0176-second-highest-salary/",
+      "readmePath": "Medium/0176-second-highest-salary/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -43,7 +43,7 @@
           "filename": "0176-second-highest-salary.py",
           "path": "0176-second-highest-salary/0176-second-highest-salary.py",
           "sha": "19b9a7f80144d158c1a39c6db3b001ed9e16ac03",
-          "lastSyncedAt": "2026-11-27T20:31:50.425Z"
+          "lastSyncedAt": "2026-11-27T20:37:41.372Z"
         }
       ]
     },
