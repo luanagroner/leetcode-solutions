@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:37:02.793Z",
+  "updatedAt": "2026-11-27T20:37:05.049Z",
   "problems": [
     {
       "frontendId": "175",
@@ -434,8 +434,8 @@
       "problemName": "0607-sales-person",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/sales-person/",
-      "folderPath": "0607-sales-person/",
-      "readmePath": "0607-sales-person/README.md",
+      "folderPath": "Easy/0607-sales-person/",
+      "readmePath": "Easy/0607-sales-person/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -443,7 +443,7 @@
           "filename": "0607-sales-person.py",
           "path": "0607-sales-person/0607-sales-person.py",
           "sha": "590a8324426f0d79d8a4312e6327374dc3e11198",
-          "lastSyncedAt": "2026-11-27T20:31:11.714Z"
+          "lastSyncedAt": "2026-11-27T20:37:05.049Z"
         }
       ]
     },
