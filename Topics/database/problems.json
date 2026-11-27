@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:24:11.206Z",
+  "updatedAt": "2026-11-27T20:24:15.761Z",
   "problems": [
+    {
+      "frontendId": "570",
+      "title": "Managers with at Least 5 Direct Reports",
+      "slug": "managers-with-at-least-5-direct-reports",
+      "problemName": "0570-managers-with-at-least-5-direct-reports",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/managers-with-at-least-5-direct-reports/",
+      "folderPath": "0570-managers-with-at-least-5-direct-reports/",
+      "readmePath": "0570-managers-with-at-least-5-direct-reports/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "0570-managers-with-at-least-5-direct-reports.py",
+          "path": "0570-managers-with-at-least-5-direct-reports/0570-managers-with-at-least-5-direct-reports.py",
+          "sha": "f0b4d9f543bd1017b92ef43d6769e16a2860cc38",
+          "lastSyncedAt": "2026-11-27T20:24:15.761Z"
+        }
+      ]
+    },
     {
       "frontendId": "585",
       "title": "Investments in 2016",
