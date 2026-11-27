@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:37:41.372Z",
+  "updatedAt": "2026-11-27T20:37:43.635Z",
   "problems": [
     {
       "frontendId": "175",
@@ -54,8 +54,8 @@
       "problemName": "0177-nth-highest-salary",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/nth-highest-salary/",
-      "folderPath": "0177-nth-highest-salary/",
-      "readmePath": "0177-nth-highest-salary/README.md",
+      "folderPath": "Medium/0177-nth-highest-salary/",
+      "readmePath": "Medium/0177-nth-highest-salary/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -63,7 +63,7 @@
           "filename": "0177-nth-highest-salary.py",
           "path": "0177-nth-highest-salary/0177-nth-highest-salary.py",
           "sha": "f5d913b7f7300779ea6b2fac898432c196623896",
-          "lastSyncedAt": "2026-11-27T20:31:53.091Z"
+          "lastSyncedAt": "2026-11-27T20:37:43.635Z"
         }
       ]
     },
