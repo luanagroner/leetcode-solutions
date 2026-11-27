@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:42:55.182Z",
+  "updatedAt": "2026-11-27T20:42:57.282Z",
   "problems": [
     {
       "frontendId": "175",
@@ -774,8 +774,8 @@
       "problemName": "1341-movie-rating",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/movie-rating/",
-      "folderPath": "Medium/1341-movie-rating/",
-      "readmePath": "Medium/1341-movie-rating/README.md",
+      "folderPath": "1341-movie-rating/",
+      "readmePath": "1341-movie-rating/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -783,7 +783,7 @@
           "filename": "1341-movie-rating.py",
           "path": "1341-movie-rating/1341-movie-rating.py",
           "sha": "46211e5b55a37eff23b06a6f8dca860e32f611a8",
-          "lastSyncedAt": "2026-11-27T20:37:00.709Z"
+          "lastSyncedAt": "2026-11-27T20:42:57.282Z"
         }
       ]
     },
