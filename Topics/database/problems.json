@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:28:59.199Z",
+  "updatedAt": "2026-11-27T20:29:01.287Z",
   "problems": [
     {
       "frontendId": "175",
@@ -703,7 +703,7 @@
           "filename": "1179-reformat-department-table.sql",
           "path": "1179-reformat-department-table/1179-reformat-department-table.sql",
           "sha": "e8197e82913669f9dcd0029b5889148cf7428498",
-          "lastSyncedAt": "2026-11-27T20:24:32.678Z"
+          "lastSyncedAt": "2026-11-27T20:29:01.287Z"
         }
       ]
     },
