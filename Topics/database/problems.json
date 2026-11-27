@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T21:19:48.039Z",
+  "updatedAt": "2026-11-27T21:19:50.051Z",
   "problems": [
     {
       "frontendId": "175",
@@ -523,7 +523,7 @@
           "filename": "0626-exchange-seats.sql",
           "path": "0626-exchange-seats/0626-exchange-seats.sql",
           "sha": "fc60f7a82f91ee3ddce29308d9b04354b0b92a93",
-          "lastSyncedAt": "2026-11-27T20:47:08.035Z"
+          "lastSyncedAt": "2026-11-27T21:19:50.051Z"
         }
       ]
     },
