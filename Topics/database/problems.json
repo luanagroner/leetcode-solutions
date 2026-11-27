@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:24:24.249Z",
+  "updatedAt": "2026-11-27T20:24:28.584Z",
   "problems": [
     {
       "frontendId": "550",
@@ -104,6 +104,26 @@
           "path": "0607-sales-person/0607-sales-person.py",
           "sha": "590a8324426f0d79d8a4312e6327374dc3e11198",
           "lastSyncedAt": "2026-11-27T20:24:02.510Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1211",
+      "title": "Queries Quality and Percentage",
+      "slug": "queries-quality-and-percentage",
+      "problemName": "1211-queries-quality-and-percentage",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/queries-quality-and-percentage/",
+      "folderPath": "1211-queries-quality-and-percentage/",
+      "readmePath": "1211-queries-quality-and-percentage/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "1211-queries-quality-and-percentage.py",
+          "path": "1211-queries-quality-and-percentage/1211-queries-quality-and-percentage.py",
+          "sha": "77c38d04e8afc6ab88563c22ed95156bf77fe070",
+          "lastSyncedAt": "2026-11-27T20:24:28.584Z"
         }
       ]
     },
