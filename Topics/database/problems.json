@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:25:16.925Z",
+  "updatedAt": "2026-11-27T20:25:21.188Z",
   "problems": [
     {
       "frontendId": "176",
@@ -384,6 +384,26 @@
           "path": "1341-movie-rating/1341-movie-rating.py",
           "sha": "46211e5b55a37eff23b06a6f8dca860e32f611a8",
           "lastSyncedAt": "2026-11-27T20:23:54.439Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1527",
+      "title": "Patients With a Condition",
+      "slug": "patients-with-a-condition",
+      "problemName": "1527-patients-with-a-condition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/patients-with-a-condition/",
+      "folderPath": "1527-patients-with-a-condition/",
+      "readmePath": "1527-patients-with-a-condition/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "1527-patients-with-a-condition.py",
+          "path": "1527-patients-with-a-condition/1527-patients-with-a-condition.py",
+          "sha": "8bfdffa801d04dd8fa4cdd2415cce56874a3ae05",
+          "lastSyncedAt": "2026-11-27T20:25:21.188Z"
         }
       ]
     },
