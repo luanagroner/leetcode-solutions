@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:46:29.993Z",
+  "updatedAt": "2026-11-27T20:46:32.502Z",
   "problems": [
     {
       "frontendId": "175",
@@ -914,8 +914,8 @@
       "problemName": "1757-recyclable-and-low-fat-products",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
-      "folderPath": "Easy/1757-recyclable-and-low-fat-products/",
-      "readmePath": "Easy/1757-recyclable-and-low-fat-products/README.md",
+      "folderPath": "1757-recyclable-and-low-fat-products/",
+      "readmePath": "1757-recyclable-and-low-fat-products/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -923,7 +923,7 @@
           "filename": "1757-recyclable-and-low-fat-products.py",
           "path": "1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.py",
           "sha": "347ceaa2aef9b81e0a5808616a57c739d65d0b8b",
-          "lastSyncedAt": "2026-11-27T20:38:03.185Z"
+          "lastSyncedAt": "2026-11-27T20:46:32.502Z"
         }
       ]
     },
