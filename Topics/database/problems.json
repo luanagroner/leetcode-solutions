@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:27:20.201Z",
+  "updatedAt": "2026-11-27T20:27:24.249Z",
   "problems": [
     {
       "frontendId": "176",
@@ -204,6 +204,26 @@
           "path": "0585-investments-in-2016/0585-investments-in-2016.py",
           "sha": "0afcdc1c12a749c64cddfd6083c434e3e686185f",
           "lastSyncedAt": "2026-11-27T20:24:11.206Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "596",
+      "title": "Classes With at Least 5 Students",
+      "slug": "classes-with-at-least-5-students",
+      "problemName": "0596-classes-with-at-least-5-students",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/classes-with-at-least-5-students/",
+      "folderPath": "0596-classes-with-at-least-5-students/",
+      "readmePath": "0596-classes-with-at-least-5-students/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0596-classes-with-at-least-5-students.sql",
+          "path": "0596-classes-with-at-least-5-students/0596-classes-with-at-least-5-students.sql",
+          "sha": "57b339e91d6676e110d68893cf5b025083a3d227",
+          "lastSyncedAt": "2026-11-27T20:27:24.249Z"
         }
       ]
     },
