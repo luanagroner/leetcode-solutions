@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:43:08.322Z",
+  "updatedAt": "2026-11-27T20:43:10.581Z",
   "problems": [
     {
       "frontendId": "175",
@@ -254,8 +254,8 @@
       "problemName": "0550-game-play-analysis-iv",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/game-play-analysis-iv/",
-      "folderPath": "Medium/0550-game-play-analysis-iv/",
-      "readmePath": "Medium/0550-game-play-analysis-iv/README.md",
+      "folderPath": "0550-game-play-analysis-iv/",
+      "readmePath": "0550-game-play-analysis-iv/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -263,7 +263,7 @@
           "filename": "0550-game-play-analysis-iv.py",
           "path": "0550-game-play-analysis-iv/0550-game-play-analysis-iv.py",
           "sha": "5cfa46edc8b84fbd4c29f68c93fe5d9cb0359430",
-          "lastSyncedAt": "2026-11-27T20:37:13.875Z"
+          "lastSyncedAt": "2026-11-27T20:43:10.581Z"
         }
       ]
     },
