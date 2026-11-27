@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:46:51.826Z",
+  "updatedAt": "2026-11-27T20:46:53.910Z",
   "problems": [
     {
       "frontendId": "175",
@@ -554,8 +554,8 @@
       "problemName": "1050-actors-and-directors-who-cooperated-at-least-three-times",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/actors-and-directors-who-cooperated-at-least-three-times/",
-      "folderPath": "Easy/1050-actors-and-directors-who-cooperated-at-least-three-times/",
-      "readmePath": "Easy/1050-actors-and-directors-who-cooperated-at-least-three-times/README.md",
+      "folderPath": "1050-actors-and-directors-who-cooperated-at-least-three-times/",
+      "readmePath": "1050-actors-and-directors-who-cooperated-at-least-three-times/README.md",
       "solutions": [
         {
           "language": "MySQL",
@@ -563,7 +563,7 @@
           "filename": "1050-actors-and-directors-who-cooperated-at-least-three-times.sql",
           "path": "1050-actors-and-directors-who-cooperated-at-least-three-times/1050-actors-and-directors-who-cooperated-at-least-three-times.sql",
           "sha": "c9e4b6a4a7d8651bb2b1d2dfec6b7ea335dcf1a6",
-          "lastSyncedAt": "2026-11-27T20:38:25.006Z"
+          "lastSyncedAt": "2026-11-27T20:46:53.910Z"
         }
       ]
     },
