@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:43:21.588Z",
+  "updatedAt": "2026-11-27T20:43:24.901Z",
   "problems": [
     {
       "frontendId": "175",
@@ -654,8 +654,8 @@
       "problemName": "1141-user-activity-for-the-past-30-days-i",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/user-activity-for-the-past-30-days-i/",
-      "folderPath": "Easy/1141-user-activity-for-the-past-30-days-i/",
-      "readmePath": "Easy/1141-user-activity-for-the-past-30-days-i/README.md",
+      "folderPath": "1141-user-activity-for-the-past-30-days-i/",
+      "readmePath": "1141-user-activity-for-the-past-30-days-i/README.md",
       "solutions": [
         {
           "language": "MySQL",
@@ -663,7 +663,7 @@
           "filename": "1141-user-activity-for-the-past-30-days-i.sql",
           "path": "1141-user-activity-for-the-past-30-days-i/1141-user-activity-for-the-past-30-days-i.sql",
           "sha": "a4992e27b0e1ddb4a5322af2d12bce9b4bca3703",
-          "lastSyncedAt": "2026-11-27T20:37:24.784Z"
+          "lastSyncedAt": "2026-11-27T20:43:24.901Z"
         }
       ]
     },
