@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:24:28.584Z",
+  "updatedAt": "2026-11-27T20:24:32.678Z",
   "problems": [
     {
       "frontendId": "550",
@@ -104,6 +104,26 @@
           "path": "0607-sales-person/0607-sales-person.py",
           "sha": "590a8324426f0d79d8a4312e6327374dc3e11198",
           "lastSyncedAt": "2026-11-27T20:24:02.510Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1179",
+      "title": "Reformat Department Table",
+      "slug": "reformat-department-table",
+      "problemName": "1179-reformat-department-table",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reformat-department-table/",
+      "folderPath": "1179-reformat-department-table/",
+      "readmePath": "1179-reformat-department-table/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1179-reformat-department-table.sql",
+          "path": "1179-reformat-department-table/1179-reformat-department-table.sql",
+          "sha": "e8197e82913669f9dcd0029b5889148cf7428498",
+          "lastSyncedAt": "2026-11-27T20:24:32.678Z"
         }
       ]
     },
