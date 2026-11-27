@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:23:44.045Z",
+  "updatedAt": "2026-11-27T20:23:49.590Z",
   "problems": [
+    {
+      "frontendId": "1581",
+      "title": "Customer Who Visited but Did Not Make Any Transactions",
+      "slug": "customer-who-visited-but-did-not-make-any-transactions",
+      "problemName": "1581-customer-who-visited-but-did-not-make-any-transactions",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/",
+      "folderPath": "1581-customer-who-visited-but-did-not-make-any-transactions/",
+      "readmePath": "1581-customer-who-visited-but-did-not-make-any-transactions/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "1581-customer-who-visited-but-did-not-make-any-transactions.py",
+          "path": "1581-customer-who-visited-but-did-not-make-any-transactions/1581-customer-who-visited-but-did-not-make-any-transactions.py",
+          "sha": "bd8e4c57758eda58023601b96589575fd20e0dcd",
+          "lastSyncedAt": "2026-11-27T20:23:49.590Z"
+        }
+      ]
+    },
     {
       "frontendId": "1587",
       "title": "Bank Account Summary II",
