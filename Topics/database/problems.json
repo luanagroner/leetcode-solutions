@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:38:32.210Z",
+  "updatedAt": "2026-11-27T20:38:34.469Z",
   "problems": [
     {
       "frontendId": "175",
@@ -474,8 +474,8 @@
       "problemName": "0619-biggest-single-number",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/biggest-single-number/",
-      "folderPath": "0619-biggest-single-number/",
-      "readmePath": "0619-biggest-single-number/README.md",
+      "folderPath": "Easy/0619-biggest-single-number/",
+      "readmePath": "Easy/0619-biggest-single-number/README.md",
       "solutions": [
         {
           "language": "MySQL",
@@ -483,7 +483,7 @@
           "filename": "0619-biggest-single-number.sql",
           "path": "0619-biggest-single-number/0619-biggest-single-number.sql",
           "sha": "12202bc4bd03697c359c250bc5392ee8dd61174b",
-          "lastSyncedAt": "2026-11-27T20:32:45.541Z"
+          "lastSyncedAt": "2026-11-27T20:38:34.469Z"
         }
       ]
     },
