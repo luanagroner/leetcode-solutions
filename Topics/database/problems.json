@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:43:40.288Z",
+  "updatedAt": "2026-11-27T20:44:12.413Z",
   "problems": [
     {
       "frontendId": "175",
@@ -934,8 +934,8 @@
       "problemName": "1795-rearrange-products-table",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/rearrange-products-table/",
-      "folderPath": "Easy/1795-rearrange-products-table/",
-      "readmePath": "Easy/1795-rearrange-products-table/README.md",
+      "folderPath": "1795-rearrange-products-table/",
+      "readmePath": "1795-rearrange-products-table/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -943,7 +943,7 @@
           "filename": "1795-rearrange-products-table.py",
           "path": "1795-rearrange-products-table/1795-rearrange-products-table.py",
           "sha": "b3c769ca1b349e00e1bad860f1078b8387844358",
-          "lastSyncedAt": "2026-11-27T20:37:31.887Z"
+          "lastSyncedAt": "2026-11-27T20:44:12.413Z"
         }
       ]
     },
