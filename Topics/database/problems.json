@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:30:19.112Z",
+  "updatedAt": "2026-11-27T20:30:22.027Z",
   "problems": [
     {
       "frontendId": "175",
@@ -463,7 +463,7 @@
           "filename": "0610-triangle-judgement.sql",
           "path": "0610-triangle-judgement/0610-triangle-judgement.sql",
           "sha": "ce4b731dcb6b65a6f235d2b2b020220e51408ab9",
-          "lastSyncedAt": "2026-11-27T20:27:20.201Z"
+          "lastSyncedAt": "2026-11-27T20:30:22.027Z"
         }
       ]
     },
