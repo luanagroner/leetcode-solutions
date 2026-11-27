@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:24:32.678Z",
+  "updatedAt": "2026-11-27T20:24:36.546Z",
   "problems": [
+    {
+      "frontendId": "180",
+      "title": "Consecutive Numbers",
+      "slug": "consecutive-numbers",
+      "problemName": "0180-consecutive-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/consecutive-numbers/",
+      "folderPath": "0180-consecutive-numbers/",
+      "readmePath": "0180-consecutive-numbers/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0180-consecutive-numbers.sql",
+          "path": "0180-consecutive-numbers/0180-consecutive-numbers.sql",
+          "sha": "b0d0f2ad844db9ba6f470d2d1f8455f596aad645",
+          "lastSyncedAt": "2026-11-27T20:24:36.546Z"
+        }
+      ]
+    },
     {
       "frontendId": "550",
       "title": "Game Play Analysis IV",
