@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:46:16.194Z",
+  "updatedAt": "2026-11-27T20:46:18.542Z",
   "problems": [
     {
       "frontendId": "175",
@@ -794,8 +794,8 @@
       "problemName": "1517-find-users-with-valid-e-mails",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/find-users-with-valid-e-mails/",
-      "folderPath": "Easy/1517-find-users-with-valid-e-mails/",
-      "readmePath": "Easy/1517-find-users-with-valid-e-mails/README.md",
+      "folderPath": "1517-find-users-with-valid-e-mails/",
+      "readmePath": "1517-find-users-with-valid-e-mails/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -803,7 +803,7 @@
           "filename": "1517-find-users-with-valid-e-mails.py",
           "path": "1517-find-users-with-valid-e-mails/1517-find-users-with-valid-e-mails.py",
           "sha": "7ef0f26224f3c6c0097ca9b2fa37592951641a43",
-          "lastSyncedAt": "2026-11-27T20:37:48.428Z"
+          "lastSyncedAt": "2026-11-27T20:46:18.542Z"
         }
       ]
     },
