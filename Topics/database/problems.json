@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:48:10.171Z",
+  "updatedAt": "2026-11-27T20:48:12.490Z",
   "problems": [
     {
       "frontendId": "175",
@@ -394,8 +394,8 @@
       "problemName": "0596-classes-with-at-least-5-students",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/classes-with-at-least-5-students/",
-      "folderPath": "Easy/0596-classes-with-at-least-5-students/",
-      "readmePath": "Easy/0596-classes-with-at-least-5-students/README.md",
+      "folderPath": "0596-classes-with-at-least-5-students/",
+      "readmePath": "0596-classes-with-at-least-5-students/README.md",
       "solutions": [
         {
           "language": "MySQL",
@@ -403,7 +403,7 @@
           "filename": "0596-classes-with-at-least-5-students.sql",
           "path": "0596-classes-with-at-least-5-students/0596-classes-with-at-least-5-students.sql",
           "sha": "57b339e91d6676e110d68893cf5b025083a3d227",
-          "lastSyncedAt": "2026-11-27T20:38:38.953Z"
+          "lastSyncedAt": "2026-11-27T20:48:12.490Z"
         }
       ]
     },
