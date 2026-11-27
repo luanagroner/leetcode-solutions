@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:23:54.439Z",
+  "updatedAt": "2026-11-27T20:23:58.441Z",
   "problems": [
+    {
+      "frontendId": "1327",
+      "title": "List the Products Ordered in a Period",
+      "slug": "list-the-products-ordered-in-a-period",
+      "problemName": "1327-list-the-products-ordered-in-a-period",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/list-the-products-ordered-in-a-period/",
+      "folderPath": "1327-list-the-products-ordered-in-a-period/",
+      "readmePath": "1327-list-the-products-ordered-in-a-period/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "1327-list-the-products-ordered-in-a-period.py",
+          "path": "1327-list-the-products-ordered-in-a-period/1327-list-the-products-ordered-in-a-period.py",
+          "sha": "ca38ad0ed8c94fee0505ddbcfe253c1133c4af72",
+          "lastSyncedAt": "2026-11-27T20:23:58.441Z"
+        }
+      ]
+    },
     {
       "frontendId": "1341",
       "title": "Movie Rating",
