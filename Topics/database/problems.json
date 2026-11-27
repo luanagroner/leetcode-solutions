@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:38:59.323Z",
+  "updatedAt": "2026-11-27T20:39:10.181Z",
   "problems": [
     {
       "frontendId": "175",
@@ -14,8 +14,8 @@
       "problemName": "0175-combine-two-tables",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/combine-two-tables/",
-      "folderPath": "0175-combine-two-tables/",
-      "readmePath": "0175-combine-two-tables/README.md",
+      "folderPath": "Easy/0175-combine-two-tables/",
+      "readmePath": "Easy/0175-combine-two-tables/README.md",
       "solutions": [
         {
           "language": "MySQL",
@@ -23,7 +23,7 @@
           "filename": "0175-combine-two-tables.sql",
           "path": "0175-combine-two-tables/0175-combine-two-tables.sql",
           "sha": "b537f62f6b48b5048dd684046cce91b216aa4d10",
-          "lastSyncedAt": "2026-11-27T20:33:12.902Z"
+          "lastSyncedAt": "2026-11-27T20:39:10.181Z"
         }
       ]
     },
