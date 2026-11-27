@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:24:15.761Z",
+  "updatedAt": "2026-11-27T20:24:19.948Z",
   "problems": [
+    {
+      "frontendId": "550",
+      "title": "Game Play Analysis IV",
+      "slug": "game-play-analysis-iv",
+      "problemName": "0550-game-play-analysis-iv",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/game-play-analysis-iv/",
+      "folderPath": "0550-game-play-analysis-iv/",
+      "readmePath": "0550-game-play-analysis-iv/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "0550-game-play-analysis-iv.py",
+          "path": "0550-game-play-analysis-iv/0550-game-play-analysis-iv.py",
+          "sha": "5cfa46edc8b84fbd4c29f68c93fe5d9cb0359430",
+          "lastSyncedAt": "2026-11-27T20:24:19.948Z"
+        }
+      ]
+    },
     {
       "frontendId": "570",
       "title": "Managers with at Least 5 Direct Reports",
