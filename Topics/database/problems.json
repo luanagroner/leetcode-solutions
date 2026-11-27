@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:23:58.441Z",
+  "updatedAt": "2026-11-27T20:24:02.510Z",
   "problems": [
+    {
+      "frontendId": "607",
+      "title": "Sales Person",
+      "slug": "sales-person",
+      "problemName": "0607-sales-person",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sales-person/",
+      "folderPath": "0607-sales-person/",
+      "readmePath": "0607-sales-person/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "0607-sales-person.py",
+          "path": "0607-sales-person/0607-sales-person.py",
+          "sha": "590a8324426f0d79d8a4312e6327374dc3e11198",
+          "lastSyncedAt": "2026-11-27T20:24:02.510Z"
+        }
+      ]
+    },
     {
       "frontendId": "1327",
       "title": "List the Products Ordered in a Period",
