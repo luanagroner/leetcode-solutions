@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:36:55.912Z",
+  "updatedAt": "2026-11-27T20:36:58.457Z",
   "problems": [
     {
       "frontendId": "175",
@@ -834,8 +834,8 @@
       "problemName": "1581-customer-who-visited-but-did-not-make-any-transactions",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/",
-      "folderPath": "1581-customer-who-visited-but-did-not-make-any-transactions/",
-      "readmePath": "1581-customer-who-visited-but-did-not-make-any-transactions/README.md",
+      "folderPath": "Easy/1581-customer-who-visited-but-did-not-make-any-transactions/",
+      "readmePath": "Easy/1581-customer-who-visited-but-did-not-make-any-transactions/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -843,7 +843,7 @@
           "filename": "1581-customer-who-visited-but-did-not-make-any-transactions.py",
           "path": "1581-customer-who-visited-but-did-not-make-any-transactions/1581-customer-who-visited-but-did-not-make-any-transactions.py",
           "sha": "bd8e4c57758eda58023601b96589575fd20e0dcd",
-          "lastSyncedAt": "2026-11-27T20:31:03.924Z"
+          "lastSyncedAt": "2026-11-27T20:36:58.457Z"
         }
       ]
     },
