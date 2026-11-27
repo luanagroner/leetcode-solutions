@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:25:42.129Z",
+  "updatedAt": "2026-11-27T20:25:56.889Z",
   "problems": [
     {
       "frontendId": "176",
@@ -84,6 +84,26 @@
           "path": "0180-consecutive-numbers/0180-consecutive-numbers.sql",
           "sha": "b0d0f2ad844db9ba6f470d2d1f8455f596aad645",
           "lastSyncedAt": "2026-11-27T20:24:36.546Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "183",
+      "title": "Customers Who Never Order",
+      "slug": "customers-who-never-order",
+      "problemName": "0183-customers-who-never-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/customers-who-never-order/",
+      "folderPath": "0183-customers-who-never-order/",
+      "readmePath": "0183-customers-who-never-order/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "0183-customers-who-never-order.py",
+          "path": "0183-customers-who-never-order/0183-customers-who-never-order.py",
+          "sha": "5a1e0eecd8630cbe2fa5327576f13e68e570c83c",
+          "lastSyncedAt": "2026-11-27T20:25:56.889Z"
         }
       ]
     },
