@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:24:41.593Z",
+  "updatedAt": "2026-11-27T20:24:46.186Z",
   "problems": [
     {
       "frontendId": "180",
@@ -124,6 +124,26 @@
           "path": "0607-sales-person/0607-sales-person.py",
           "sha": "590a8324426f0d79d8a4312e6327374dc3e11198",
           "lastSyncedAt": "2026-11-27T20:24:02.510Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1084",
+      "title": "Sales Analysis III",
+      "slug": "sales-analysis-iii",
+      "problemName": "1084-sales-analysis-iii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sales-analysis-iii/",
+      "folderPath": "1084-sales-analysis-iii/",
+      "readmePath": "1084-sales-analysis-iii/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1084-sales-analysis-iii.sql",
+          "path": "1084-sales-analysis-iii/1084-sales-analysis-iii.sql",
+          "sha": "005e4c8a3058fea9819a4cba4ac1f214dc6707cb",
+          "lastSyncedAt": "2026-11-27T20:24:46.186Z"
         }
       ]
     },
