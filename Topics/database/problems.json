@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:43:03.922Z",
+  "updatedAt": "2026-11-27T20:43:06.170Z",
   "problems": [
     {
       "frontendId": "175",
@@ -334,8 +334,8 @@
       "problemName": "0585-investments-in-2016",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/investments-in-2016/",
-      "folderPath": "Medium/0585-investments-in-2016/",
-      "readmePath": "Medium/0585-investments-in-2016/README.md",
+      "folderPath": "0585-investments-in-2016/",
+      "readmePath": "0585-investments-in-2016/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -343,7 +343,7 @@
           "filename": "0585-investments-in-2016.py",
           "path": "0585-investments-in-2016/0585-investments-in-2016.py",
           "sha": "0afcdc1c12a749c64cddfd6083c434e3e686185f",
-          "lastSyncedAt": "2026-11-27T20:37:09.469Z"
+          "lastSyncedAt": "2026-11-27T20:43:06.170Z"
         }
       ]
     },
