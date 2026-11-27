@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:25:29.690Z",
+  "updatedAt": "2026-11-27T20:25:33.773Z",
   "problems": [
     {
       "frontendId": "176",
@@ -504,6 +504,26 @@
           "path": "1795-rearrange-products-table/1795-rearrange-products-table.py",
           "sha": "b3c769ca1b349e00e1bad860f1078b8387844358",
           "lastSyncedAt": "2026-11-27T20:24:55.007Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1873",
+      "title": "Calculate Special Bonus",
+      "slug": "calculate-special-bonus",
+      "problemName": "1873-calculate-special-bonus",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/calculate-special-bonus/",
+      "folderPath": "1873-calculate-special-bonus/",
+      "readmePath": "1873-calculate-special-bonus/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "1873-calculate-special-bonus.py",
+          "path": "1873-calculate-special-bonus/1873-calculate-special-bonus.py",
+          "sha": "1e38d33660286813efb79de53f869d03f786b957",
+          "lastSyncedAt": "2026-11-27T20:25:33.773Z"
         }
       ]
     }
