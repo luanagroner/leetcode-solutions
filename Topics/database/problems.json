@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-27T20:46:18.542Z",
+  "updatedAt": "2026-11-27T20:46:20.743Z",
   "problems": [
     {
       "frontendId": "175",
@@ -874,8 +874,8 @@
       "problemName": "1667-fix-names-in-a-table",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/fix-names-in-a-table/",
-      "folderPath": "Easy/1667-fix-names-in-a-table/",
-      "readmePath": "Easy/1667-fix-names-in-a-table/README.md",
+      "folderPath": "1667-fix-names-in-a-table/",
+      "readmePath": "1667-fix-names-in-a-table/README.md",
       "solutions": [
         {
           "language": "Pandas",
@@ -883,7 +883,7 @@
           "filename": "1667-fix-names-in-a-table.py",
           "path": "1667-fix-names-in-a-table/1667-fix-names-in-a-table.py",
           "sha": "68e46e0734c9d5da2382e6ec5038d3788c019c11",
-          "lastSyncedAt": "2026-11-27T20:37:50.559Z"
+          "lastSyncedAt": "2026-11-27T20:46:20.743Z"
         }
       ]
     },
