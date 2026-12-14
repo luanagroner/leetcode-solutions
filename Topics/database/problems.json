@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T21:23:14.577Z",
+  "updatedAt": "2026-12-14T21:23:16.879Z",
   "problems": [
     {
       "frontendId": "1280",
@@ -24,6 +24,26 @@
           "path": "1280-students-and-examinations/Pandas/1280-students-and-examinations.py",
           "sha": "6f06a3935b6c5ad081e6453f4ba3ea663265d270",
           "lastSyncedAt": "2026-12-14T21:23:12.115Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1581",
+      "title": "Customer Who Visited but Did Not Make Any Transactions",
+      "slug": "customer-who-visited-but-did-not-make-any-transactions",
+      "problemName": "1581-customer-who-visited-but-did-not-make-any-transactions",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/",
+      "folderPath": "1581-customer-who-visited-but-did-not-make-any-transactions/",
+      "readmePath": "1581-customer-who-visited-but-did-not-make-any-transactions/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "1581-customer-who-visited-but-did-not-make-any-transactions.py",
+          "path": "1581-customer-who-visited-but-did-not-make-any-transactions/1581-customer-who-visited-but-did-not-make-any-transactions.py",
+          "sha": "bd8e4c57758eda58023601b96589575fd20e0dcd",
+          "lastSyncedAt": "2026-12-14T21:23:16.879Z"
         }
       ]
     },
