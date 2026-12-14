@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T21:42:58.857Z",
+  "updatedAt": "2026-12-14T21:43:06.027Z",
   "problems": [
     {
       "frontendId": "1280",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/1280-students-and-examinations/1280-students-and-examinations.py",
           "sha": "6f06a3935b6c5ad081e6453f4ba3ea663265d270",
           "lastSyncedAt": "2026-12-14T21:42:58.857Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1587",
+      "title": "Bank Account Summary II",
+      "slug": "bank-account-summary-ii",
+      "problemName": "1587-bank-account-summary-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/bank-account-summary-ii/",
+      "folderPath": "leetcode-solutions/1587-bank-account-summary-ii/",
+      "readmePath": "leetcode-solutions/1587-bank-account-summary-ii/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "1587-bank-account-summary-ii.py",
+          "path": "leetcode-solutions/1587-bank-account-summary-ii/1587-bank-account-summary-ii.py",
+          "sha": "6e3f48f56835c906a6fca7fae88a1484708573ff",
+          "lastSyncedAt": "2026-12-14T21:43:06.027Z"
         }
       ]
     }
