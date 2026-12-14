@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T20:32:36.813Z",
+  "updatedAt": "2026-12-14T20:37:03.761Z",
   "problems": [
     {
       "frontendId": "175",
@@ -764,6 +764,14 @@
           "path": "1280-students-and-examinations/MySQL/1280-students-and-examinations.sql",
           "sha": "b8b47c346e82fd465e3fc0e7299571dc01b3166d",
           "lastSyncedAt": "2026-12-14T20:32:36.813Z"
+        },
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "1280-students-and-examinations.py",
+          "path": "1280-students-and-examinations/Pandas/1280-students-and-examinations.py",
+          "sha": "6f06a3935b6c5ad081e6453f4ba3ea663265d270",
+          "lastSyncedAt": "2026-12-14T20:37:03.761Z"
         }
       ]
     },
