@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T21:44:32.657Z",
+  "updatedAt": "2026-12-14T21:44:38.080Z",
   "problems": [
+    {
+      "frontendId": "178",
+      "title": "Rank Scores",
+      "slug": "rank-scores",
+      "problemName": "0178-rank-scores",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rank-scores/",
+      "folderPath": "leetcode-solutions/0178-rank-scores/",
+      "readmePath": "leetcode-solutions/0178-rank-scores/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "0178-rank-scores.py",
+          "path": "leetcode-solutions/0178-rank-scores/0178-rank-scores.py",
+          "sha": "751555f7e7bf0f6859d439c69af9f44c6704fa45",
+          "lastSyncedAt": "2026-12-14T21:44:38.080Z"
+        }
+      ]
+    },
     {
       "frontendId": "180",
       "title": "Consecutive Numbers",
