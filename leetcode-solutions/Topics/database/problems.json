@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T21:44:38.080Z",
+  "updatedAt": "2026-12-14T21:44:43.601Z",
   "problems": [
     {
       "frontendId": "178",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/0180-consecutive-numbers/0180-consecutive-numbers.sql",
           "sha": "b0d0f2ad844db9ba6f470d2d1f8455f596aad645",
           "lastSyncedAt": "2026-12-14T21:44:06.278Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "184",
+      "title": "Department Highest Salary",
+      "slug": "department-highest-salary",
+      "problemName": "0184-department-highest-salary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/department-highest-salary/",
+      "folderPath": "leetcode-solutions/0184-department-highest-salary/",
+      "readmePath": "leetcode-solutions/0184-department-highest-salary/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "0184-department-highest-salary.py",
+          "path": "leetcode-solutions/0184-department-highest-salary/0184-department-highest-salary.py",
+          "sha": "20bd143abe7ee346912636f026b73ab86052af32",
+          "lastSyncedAt": "2026-12-14T21:44:43.601Z"
         }
       ]
     },
