@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T21:30:04.766Z",
+  "updatedAt": "2026-12-14T21:30:07.782Z",
   "problems": [
     {
       "frontendId": "175",
@@ -383,7 +383,7 @@
           "filename": "0595-big-countries.sql",
           "path": "0595-big-countries/0595-big-countries.sql",
           "sha": "8cd38f2a592aafbe00bef5c5ebbef71fc1ef37bb",
-          "lastSyncedAt": "2026-12-14T21:25:20.034Z"
+          "lastSyncedAt": "2026-12-14T21:30:07.782Z"
         }
       ]
     },
