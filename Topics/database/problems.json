@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T20:31:04.692Z",
+  "updatedAt": "2026-12-14T20:31:11.685Z",
   "problems": [
     {
       "frontendId": "175",
@@ -763,7 +763,7 @@
           "filename": "1280-students-and-examinations.sql",
           "path": "1280-students-and-examinations/MySQL/1280-students-and-examinations.sql",
           "sha": "b8b47c346e82fd465e3fc0e7299571dc01b3166d",
-          "lastSyncedAt": "2026-12-14T20:31:04.692Z"
+          "lastSyncedAt": "2026-12-14T20:31:11.685Z"
         }
       ]
     },
