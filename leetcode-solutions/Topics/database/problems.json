@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "database",
+    "name": "Database",
+    "tagId": "61043"
+  },
+  "updatedAt": "2026-12-14T21:42:58.857Z",
+  "problems": [
+    {
+      "frontendId": "1280",
+      "title": "Students and Examinations",
+      "slug": "students-and-examinations",
+      "problemName": "1280-students-and-examinations",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/students-and-examinations/",
+      "folderPath": "leetcode-solutions/1280-students-and-examinations/",
+      "readmePath": "leetcode-solutions/1280-students-and-examinations/README.md",
+      "solutions": [
+        {
+          "language": "Pandas",
+          "extension": ".py",
+          "filename": "1280-students-and-examinations.py",
+          "path": "leetcode-solutions/1280-students-and-examinations/1280-students-and-examinations.py",
+          "sha": "6f06a3935b6c5ad081e6453f4ba3ea663265d270",
+          "lastSyncedAt": "2026-12-14T21:42:58.857Z"
+        }
+      ]
+    }
+  ]
+}
