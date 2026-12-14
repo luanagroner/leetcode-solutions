@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T21:47:01.347Z",
+  "updatedAt": "2026-12-14T21:47:06.569Z",
   "problems": [
     {
       "frontendId": "176",
@@ -244,6 +244,26 @@
           "path": "leetcode-solutions/0607-sales-person/0607-sales-person.py",
           "sha": "590a8324426f0d79d8a4312e6327374dc3e11198",
           "lastSyncedAt": "2026-12-14T21:43:26.906Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "610",
+      "title": "Triangle Judgement",
+      "slug": "triangle-judgement",
+      "problemName": "0610-triangle-judgement",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/triangle-judgement/",
+      "folderPath": "leetcode-solutions/0610-triangle-judgement/",
+      "readmePath": "leetcode-solutions/0610-triangle-judgement/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0610-triangle-judgement.sql",
+          "path": "leetcode-solutions/0610-triangle-judgement/0610-triangle-judgement.sql",
+          "sha": "ce4b731dcb6b65a6f235d2b2b020220e51408ab9",
+          "lastSyncedAt": "2026-12-14T21:47:06.569Z"
         }
       ]
     },
