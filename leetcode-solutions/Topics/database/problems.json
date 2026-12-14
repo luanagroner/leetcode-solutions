@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T21:46:45.882Z",
+  "updatedAt": "2026-12-14T21:46:50.697Z",
   "problems": [
     {
       "frontendId": "176",
@@ -244,6 +244,26 @@
           "path": "leetcode-solutions/0607-sales-person/0607-sales-person.py",
           "sha": "590a8324426f0d79d8a4312e6327374dc3e11198",
           "lastSyncedAt": "2026-12-14T21:43:26.906Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "626",
+      "title": "Exchange Seats",
+      "slug": "exchange-seats",
+      "problemName": "0626-exchange-seats",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/exchange-seats/",
+      "folderPath": "leetcode-solutions/0626-exchange-seats/",
+      "readmePath": "leetcode-solutions/0626-exchange-seats/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0626-exchange-seats.sql",
+          "path": "leetcode-solutions/0626-exchange-seats/0626-exchange-seats.sql",
+          "sha": "fc60f7a82f91ee3ddce29308d9b04354b0b92a93",
+          "lastSyncedAt": "2026-12-14T21:46:50.697Z"
         }
       ]
     },
