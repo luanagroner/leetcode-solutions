@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T21:44:17.491Z",
+  "updatedAt": "2026-12-14T21:44:22.306Z",
   "problems": [
     {
       "frontendId": "180",
@@ -124,6 +124,26 @@
           "path": "leetcode-solutions/0607-sales-person/0607-sales-person.py",
           "sha": "590a8324426f0d79d8a4312e6327374dc3e11198",
           "lastSyncedAt": "2026-12-14T21:43:26.906Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1075",
+      "title": "Project Employees I",
+      "slug": "project-employees-i",
+      "problemName": "1075-project-employees-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/project-employees-i/",
+      "folderPath": "leetcode-solutions/1075-project-employees-i/",
+      "readmePath": "leetcode-solutions/1075-project-employees-i/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1075-project-employees-i.sql",
+          "path": "leetcode-solutions/1075-project-employees-i/1075-project-employees-i.sql",
+          "sha": "8bab08d5e6375df6bbcda2edf9dc1bba370c777b",
+          "lastSyncedAt": "2026-12-14T21:44:22.306Z"
         }
       ]
     },
