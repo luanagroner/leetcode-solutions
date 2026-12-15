@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-15T12:37:12.814Z",
+  "updatedAt": "2026-12-15T12:37:15.761Z",
   "problems": [
     {
       "frontendId": "175",
@@ -623,7 +623,7 @@
           "filename": "1075-project-employees-i.sql",
           "path": "leetcode-solutions/1075-project-employees-i/1075-project-employees-i.sql",
           "sha": "8bab08d5e6375df6bbcda2edf9dc1bba370c777b",
-          "lastSyncedAt": "2026-12-14T21:44:22.306Z"
+          "lastSyncedAt": "2026-12-15T12:37:15.761Z"
         }
       ]
     },
