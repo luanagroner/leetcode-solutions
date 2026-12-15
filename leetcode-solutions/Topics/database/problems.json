@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-15T12:38:36.299Z",
+  "updatedAt": "2026-12-15T12:38:40.701Z",
   "problems": [
     {
       "frontendId": "175",
@@ -463,7 +463,7 @@
           "filename": "0610-triangle-judgement.sql",
           "path": "leetcode-solutions/0610-triangle-judgement/0610-triangle-judgement.sql",
           "sha": "ce4b731dcb6b65a6f235d2b2b020220e51408ab9",
-          "lastSyncedAt": "2026-12-14T21:47:06.569Z"
+          "lastSyncedAt": "2026-12-15T12:38:40.701Z"
         }
       ]
     },
