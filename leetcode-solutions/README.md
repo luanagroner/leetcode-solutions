@@ -11,7 +11,7 @@ Contains topicwise list of solved problems.
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 22 |
+| 0 days | 3 days | 22 |
 
 | Date | Problems |
 | --- | ---: |
