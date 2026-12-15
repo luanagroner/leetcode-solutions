@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-15T12:36:48.880Z",
+  "updatedAt": "2026-12-15T12:36:51.456Z",
   "problems": [
     {
       "frontendId": "175",
@@ -283,7 +283,7 @@
           "filename": "0570-managers-with-at-least-5-direct-reports.py",
           "path": "leetcode-solutions/0570-managers-with-at-least-5-direct-reports/0570-managers-with-at-least-5-direct-reports.py",
           "sha": "f0b4d9f543bd1017b92ef43d6769e16a2860cc38",
-          "lastSyncedAt": "2026-12-14T21:43:40.935Z"
+          "lastSyncedAt": "2026-12-15T12:36:51.456Z"
         }
       ]
     },
