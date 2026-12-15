@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-15T12:36:54.031Z",
+  "updatedAt": "2026-12-15T12:36:57.075Z",
   "problems": [
     {
       "frontendId": "175",
@@ -743,7 +743,7 @@
           "filename": "1251-average-selling-price.sql",
           "path": "leetcode-solutions/1251-average-selling-price/1251-average-selling-price.sql",
           "sha": "da3f13e67d239ae8fc00cddfc6fda82239531692",
-          "lastSyncedAt": "2026-12-14T21:43:51.213Z"
+          "lastSyncedAt": "2026-12-15T12:36:57.075Z"
         }
       ]
     },
